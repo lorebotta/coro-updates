@@ -1,14 +1,28 @@
-# Coro Party per Windows
+# Coro Party per Windows x64
 
 [**Scarica Coro-Setup.exe per Windows x64**](https://github.com/lorebotta/coro-updates/releases/latest/download/Coro-Setup.exe) · [Ultima versione e checksum](https://github.com/lorebotta/coro-updates/releases/latest)
 
 Coro è un client indipendente per partecipare ai Party PlayStation dal PC. Non è affiliato a Sony Interactive Entertainment.
 
+## Quale versione scaricare
+
+Questa pagina distribuisce la **versione stabile per Windows x64**. Se usi macOS o Linux, il file EXE non è adatto al tuo sistema. I pacchetti di collaudo seguono un canale separato e non ricevono gli aggiornamenti di questa pagina.
+
 ## Installazione
 
 1. Chiudi Coro se lo stai usando.
-2. Scarica **Coro-Setup.exe** dal link qui sopra e aprilo con un doppio clic.
-3. Per riaprire l’app cerca **Coro Party** nel menu Start. Se occorre accedere, usa **Accedi con PlayStation** e completa l’accesso sul sito Sony.
+2. Scarica **Coro-Setup.exe** dal link qui sopra. Prima di aprirlo, confronta l’impronta del file con quella pubblicata assieme alla versione.
+3. Apri **Coro-Setup.exe** con un doppio clic. Per riaprire l’app cerca **Coro Party** nel menu Start. Se occorre accedere, usa **Accedi con PlayStation** e completa l’accesso sul sito Sony.
+
+### Come verificare il download
+
+Apri [l’elenco delle versioni](https://github.com/lorebotta/coro-updates/releases), scegli la stessa versione dell’installer e scarica **SHA256SUMS.txt**. Nella cartella dei download apri PowerShell ed esegui il comando seguente.
+
+```powershell
+(Get-FileHash -LiteralPath .\Coro-Setup.exe -Algorithm SHA256).Hash
+```
+
+Confronta tutti i 64 caratteri con l’impronta accanto a **Coro-Setup.exe** nel file di testo. Le maiuscole e le minuscole sono equivalenti. Se i valori differiscono, lascia chiuso il file e scarica di nuovo entrambi gli allegati dalla stessa versione.
 
 ## Aggiornamenti
 
