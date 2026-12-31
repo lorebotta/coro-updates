@@ -4,9 +4,18 @@
 
 Coro è un client indipendente per partecipare ai Party PlayStation dal PC. Non è affiliato a Sony Interactive Entertainment.
 
+## Novità della 0.8.0
+
+- L’audio del party gestisce meglio i ritardi durante la condivisione e il passaggio alla mini-finestra.
+- Con **Apri griglia** puoi guardare fino a quattro dirette e scegliere quale ascoltare.
+- **Richiedi schermo** funziona tra utenti Coro che hanno attivato le richieste. Se un amico usa solo PS5, completa la richiesta in PlayStation App.
+- **Clip del party** salva gli ultimi 15, 30 o 60 secondi in WAV. Chiedi il consenso di tutti prima di attivarla per la chiamata.
+- **Doppia chat** permette di dare priorità al gioco o al party. Per separare i microfoni serve configurare l’audio del gioco sul PC.
+- Puoi entrare in **Solo ascolto** senza microfono e consultare la diagnostica in **Audio e voce**.
+
 ## Quale versione scaricare
 
-Questa pagina distribuisce la **versione stabile per Windows x64**. Se usi macOS o Linux, il file EXE non è adatto al tuo sistema. I pacchetti di collaudo seguono un canale separato e non ricevono gli aggiornamenti di questa pagina.
+Questa pagina distribuisce la **versione stabile per Windows x64**. Se usi macOS o Linux, il file EXE non è adatto al tuo sistema. Le versioni di collaudo `-dev` hanno un profilo separato e richiedono l’installazione manuale della versione stabile.
 
 ## Installazione
 
