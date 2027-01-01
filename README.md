@@ -2,27 +2,29 @@
 
 Coro ti permette di partecipare ai Party PlayStation dal computer. È un progetto indipendente, senza affiliazione con Sony Interactive Entertainment.
 
-## Scarica Coro 0.8.2
+## Scarica Coro 0.8.3
 
 | Sistema | Download |
 | --- | --- |
 | Windows x64 | [Coro-Setup.exe](https://github.com/lorebotta/coro-updates/releases/latest/download/Coro-Setup.exe) |
-| macOS 14 o successivo con chip Apple | [DMG per Mac](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/Coro-0.8.2-mac-arm64.dmg) |
-| Linux x86-64 | [DEB amd64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/Coro-0.8.2-linux-amd64.deb) · [AppImage x86_64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/Coro-0.8.2-linux-x86_64.AppImage) |
-| Linux ARM64 | [DEB arm64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/Coro-0.8.2-linux-arm64.deb) · [AppImage arm64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/Coro-0.8.2-linux-arm64.AppImage) |
+| macOS 14 o successivo con chip Apple | [DMG per Mac](https://github.com/lorebotta/coro-updates/releases/download/v0.8.3/Coro-0.8.3-mac-arm64.dmg) |
+| Linux x86-64 | [DEB amd64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.3/Coro-0.8.3-linux-amd64.deb) · [AppImage x86_64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.3/Coro-0.8.3-linux-x86_64.AppImage) |
+| Linux ARM64 | [DEB arm64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.3/Coro-0.8.3-linux-arm64.deb) · [AppImage arm64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.3/Coro-0.8.3-linux-arm64.AppImage) |
 
-[Impronte SHA-256 della 0.8.2](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/SHA256SUMS.txt) · [Ultima versione e tutti i file](https://github.com/lorebotta/coro-updates/releases/latest)
+[Impronte SHA-256 della 0.8.3](https://github.com/lorebotta/coro-updates/releases/download/v0.8.3/SHA256SUMS.txt) · [Ultima versione e tutti i file](https://github.com/lorebotta/coro-updates/releases/latest)
 
 Su Linux, esegui `uname -m` nel terminale. Se leggi `x86_64`, scegli Linux x86-64. Se leggi `aarch64`, scegli Linux ARM64.
 
 ## Condividere lo schermo tra due computer
 
-**Aggiornate entrambi Coro alla 0.8.2** ed entrate nella chat vocale dello stesso Party. Coro ora divide i dati dell’invito video in più parti cifrate per evitare che il Party rifiuti un invito troppo grande.
+**Aggiornate entrambi Coro alla 0.8.3** ed entrate nella chat vocale dello stesso Party. Potete condividere entrambi lo schermo nello stesso momento. Ogni persona sceglie che cosa mostrare.
 
 1. Chi condivide attiva **Ricevi richieste su Coro**.
 2. Chi vuole guardare sceglie **Richiedi schermo** accanto al nome dell’amico.
 3. Chi condivide preme **Scegli finestra**, controlla l’anteprima e conferma con **Condividi con…**.
 4. Chi ha inviato la richiesta preme **Guarda** nel Party.
+
+**Per mostrarvi entrambi lo schermo**, chi sta guardando attiva **Ricevi richieste su Coro**. Chi sta già trasmettendo può ora premere **Richiedi schermo** accanto a **Interrompi invio**. Ripetete i passaggi 3 e 4 a ruoli invertiti. Puoi interrompere il tuo invio o chiudere il video dell’amico separatamente.
 
 La condivisione diretta trasmette solo il video. Le voci restano nella chiamata. Alcune reti possono impedire il collegamento diretto.
 
@@ -33,7 +35,7 @@ Chiudi Coro. Prima di aprire il file, scarica `SHA256SUMS.txt` dalla [stessa ver
 | Sistema | Comando |
 | --- | --- |
 | Windows, in PowerShell | `(Get-FileHash -LiteralPath .\Coro-Setup.exe -Algorithm SHA256).Hash` |
-| macOS, nel Terminale | `shasum -a 256 Coro-0.8.2-mac-arm64.dmg` |
+| macOS, nel Terminale | `shasum -a 256 Coro-0.8.3-mac-arm64.dmg` |
 | Linux, nel terminale | `sha256sum nome-del-file` sostituendo `nome-del-file` con il nome del pacchetto scaricato |
 
 Confronta tutti i 64 caratteri con l’impronta accanto allo stesso nome in `SHA256SUMS.txt`. Maiuscole e minuscole sono equivalenti. Se i valori differiscono, lascia chiuso il file e scarica di nuovo entrambi gli allegati dalla stessa versione.
