@@ -1,59 +1,62 @@
-# Coro Party per Windows x64
+# Coro Party per Windows, macOS e Linux
 
-[**Scarica Coro-Setup.exe per Windows x64**](https://github.com/lorebotta/coro-updates/releases/latest/download/Coro-Setup.exe) · [Ultima versione e checksum](https://github.com/lorebotta/coro-updates/releases/latest)
+Coro ti permette di partecipare ai Party PlayStation dal computer. È un progetto indipendente, senza affiliazione con Sony Interactive Entertainment.
 
-Coro è un client indipendente per partecipare ai Party PlayStation dal PC. Non è affiliato a Sony Interactive Entertainment.
+## Scarica Coro 0.8.2
 
-## Novità della 0.8.1
+| Sistema | Download |
+| --- | --- |
+| Windows x64 | [Coro-Setup.exe](https://github.com/lorebotta/coro-updates/releases/latest/download/Coro-Setup.exe) |
+| macOS 14 o successivo con chip Apple | [DMG per Mac](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/Coro-0.8.2-mac-arm64.dmg) |
+| Linux x86-64 | [DEB amd64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/Coro-0.8.2-linux-amd64.deb) · [AppImage x86_64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/Coro-0.8.2-linux-x86_64.AppImage) |
+| Linux ARM64 | [DEB arm64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/Coro-0.8.2-linux-arm64.deb) · [AppImage arm64](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/Coro-0.8.2-linux-arm64.AppImage) |
 
-- Se PlayStation rifiuta il collegamento mentre il Party si aggiorna, Coro rilegge i dati della chat vocale prima di riprovare.
-- Se compare **Voce scollegata**, premi **Rientra in voce** per riconnetterti senza lasciare il Party.
-- Sui PC con più schede di rete, Coro controlla quale usa Windows per raggiungere il servizio vocale.
+[Impronte SHA-256 della 0.8.2](https://github.com/lorebotta/coro-updates/releases/download/v0.8.2/SHA256SUMS.txt) · [Ultima versione e tutti i file](https://github.com/lorebotta/coro-updates/releases/latest)
 
-## Novità della 0.8.0
+Su Linux, esegui `uname -m` nel terminale. Se leggi `x86_64`, scegli Linux x86-64. Se leggi `aarch64`, scegli Linux ARM64.
 
-- L’audio del party gestisce meglio i ritardi durante la condivisione e il passaggio alla mini-finestra.
-- Con **Apri griglia** puoi guardare fino a quattro dirette e scegliere quale ascoltare.
-- **Richiedi schermo** funziona tra utenti Coro che hanno attivato le richieste. Se un amico usa solo PS5, completa la richiesta in PlayStation App.
-- **Clip del party** salva gli ultimi 15, 30 o 60 secondi in WAV. Chiedi il consenso di tutti prima di attivarla per la chiamata.
-- **Doppia chat** permette di dare priorità al gioco o al party. Per separare i microfoni serve configurare l’audio del gioco sul PC.
-- Puoi entrare in **Solo ascolto** senza microfono e consultare la diagnostica in **Audio e voce**.
+## Condividere lo schermo tra due computer
 
-## Quale versione scaricare
+**Aggiornate entrambi Coro alla 0.8.2** ed entrate nella chat vocale dello stesso Party. Coro ora divide i dati dell’invito video in più parti cifrate per evitare che il Party rifiuti un invito troppo grande.
 
-Questa pagina distribuisce la **versione stabile per Windows x64**. Se usi macOS o Linux, il file EXE non è adatto al tuo sistema. Le versioni di collaudo `-dev` hanno un profilo separato e richiedono l’installazione manuale della versione stabile.
+1. Chi condivide attiva **Ricevi richieste su Coro**.
+2. Chi vuole guardare sceglie **Richiedi schermo** accanto al nome dell’amico.
+3. Chi condivide preme **Scegli finestra**, controlla l’anteprima e conferma con **Condividi con…**.
+4. Chi ha inviato la richiesta preme **Guarda** nel Party.
 
-## Installazione
+La condivisione diretta trasmette solo il video. Le voci restano nella chiamata. Alcune reti possono impedire il collegamento diretto.
 
-1. Chiudi Coro se lo stai usando.
-2. Scarica **Coro-Setup.exe** dal link qui sopra. Prima di aprirlo, confronta l’impronta del file con quella pubblicata assieme alla versione.
-3. Apri **Coro-Setup.exe** con un doppio clic. Per riaprire l’app cerca **Coro Party** nel menu Start. Se occorre accedere, usa **Accedi con PlayStation** e completa l’accesso sul sito Sony.
+## Verificare e installare il download
 
-### Come verificare il download
+Chiudi Coro. Prima di aprire il file, scarica `SHA256SUMS.txt` dalla [stessa versione](https://github.com/lorebotta/coro-updates/releases) del pacchetto. Nella cartella dei download esegui il comando per il tuo sistema.
 
-Apri [l’elenco delle versioni](https://github.com/lorebotta/coro-updates/releases), scegli la stessa versione dell’installer e scarica **SHA256SUMS.txt**. Nella cartella dei download apri PowerShell ed esegui il comando seguente.
+| Sistema | Comando |
+| --- | --- |
+| Windows, in PowerShell | `(Get-FileHash -LiteralPath .\Coro-Setup.exe -Algorithm SHA256).Hash` |
+| macOS, nel Terminale | `shasum -a 256 Coro-0.8.2-mac-arm64.dmg` |
+| Linux, nel terminale | `sha256sum nome-del-file` sostituendo `nome-del-file` con il nome del pacchetto scaricato |
 
-```powershell
-(Get-FileHash -LiteralPath .\Coro-Setup.exe -Algorithm SHA256).Hash
-```
+Confronta tutti i 64 caratteri con l’impronta accanto allo stesso nome in `SHA256SUMS.txt`. Maiuscole e minuscole sono equivalenti. Se i valori differiscono, lascia chiuso il file e scarica di nuovo entrambi gli allegati dalla stessa versione.
 
-Confronta tutti i 64 caratteri con l’impronta accanto a **Coro-Setup.exe** nel file di testo. Le maiuscole e le minuscole sono equivalenti. Se i valori differiscono, lascia chiuso il file e scarica di nuovo entrambi gli allegati dalla stessa versione.
+- **Windows** — Apri `Coro-Setup.exe` con un doppio clic. Windows potrebbe mostrare un avviso perché manca la firma Authenticode. Per riaprire l’app cerca **Coro Party** nel menu Start.
+- **macOS** — Apri il DMG, trascina Coro in **Applicazioni** e aprilo da lì. L’app ha una firma locale, senza Developer ID o notarizzazione. Se macOS la blocca, verifica l’origine e consulta le [indicazioni di Apple](https://support.apple.com/it-it/102445).
+- **Linux** — Su Debian o Ubuntu apri il DEB con il gestore dei pacchetti. Per usare l’AppImage, rendila eseguibile nelle proprietà del file e aprila.
+
+Al primo avvio scegli **Accedi con PlayStation** e completa l’accesso sul sito Sony. Su Mac e Linux l’accesso guidato richiede Chrome, Edge o Chromium.
 
 ## Aggiornamenti
 
-Dalla 0.3.0 Coro cerca gli aggiornamenti all’avvio e ogni quattro ore. Li scarica in background e ne verifica firma e integrità. Per controllare manualmente scegli **Novità**.
+**macOS e Linux** — Apri **Novità → Apri i download su GitHub** per scaricare la nuova versione. Chiudi Coro e installa il pacchetto come descritto sopra.
 
-Dalla 0.4.0, quando compare **Aggiorna Coro**, puoi scegliere quando installare.
+**Windows x64** — Dalla 0.3.0 Coro cerca gli aggiornamenti all’avvio e ogni quattro ore. Li scarica in background e ne verifica la firma e l’integrità. Per controllare manualmente scegli **Novità → Controlla aggiornamenti**.
 
-- **Per aggiornare subito**, premi **Aggiorna Coro** e scegli **Riavvia e aggiorna**. Il riavvio interrompe la chiamata. Coro si riapre al termine dell’installazione.
-- **Per finire la partita**, continua a usare Coro. L’aggiornamento si installa quando chiudi l’app, che resta chiusa.
+- Dalla 0.4.0 puoi scegliere **Aggiorna Coro → Riavvia e aggiorna**. Il riavvio interrompe la chiamata. Se preferisci finire la partita, l’aggiornamento si installa quando chiudi l’app.
+- Con la 0.3.0 e la 0.3.1 attendi **Pronto** e chiudi Coro. Se hai la 0.2.1 o una versione precedente, installa una volta la versione corrente senza disinstallare quella vecchia.
 
-Con la 0.3.0 e la 0.3.1, quando compare **Pronto**, chiudi Coro. Si riaprirà dopo l’installazione. Se hai la 0.2.1 o una versione precedente, installa una volta la versione corrente senza disinstallare quella vecchia.
+Le versioni di collaudo `-dev` hanno un profilo separato e richiedono l’installazione manuale della versione stabile.
 
 ## Sicurezza
 
-L’installer è privo di firma Authenticode. Windows potrebbe mostrare un avviso. Controlla l’origine del file prima di eseguirlo. La firma degli aggiornamenti viene verificata direttamente da Coro.
-
-Non condividere credenziali, codici NPSSO, file di sessione o schermate di accesso. Questa pagina ospita i download pubblici. Gli archivi automatici di GitHub contengono solo questa pagina.
+Non condividere credenziali, codici NPSSO, file di sessione o schermate di accesso. Questa pagina ospita i download pubblici. Gli archivi automatici di GitHub contengono solo questa guida.
 
 Coro deriva da PartyBridge. L’app contiene la licenza MIT e gli avvisi di terze parti.
