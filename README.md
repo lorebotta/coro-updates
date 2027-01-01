@@ -4,6 +4,12 @@
 
 Coro è un client indipendente per partecipare ai Party PlayStation dal PC. Non è affiliato a Sony Interactive Entertainment.
 
+## Novità della 0.8.1
+
+- Se PlayStation rifiuta il collegamento mentre il Party si aggiorna, Coro rilegge i dati della chat vocale prima di riprovare.
+- Se compare **Voce scollegata**, premi **Rientra in voce** per riconnetterti senza lasciare il Party.
+- Sui PC con più schede di rete, Coro controlla quale usa Windows per raggiungere il servizio vocale.
+
 ## Novità della 0.8.0
 
 - L’audio del party gestisce meglio i ritardi durante la condivisione e il passaggio alla mini-finestra.
