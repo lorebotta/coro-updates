@@ -28,6 +28,14 @@ Su Linux, esegui `uname -m` nel terminale. Se leggi `x86_64`, scegli Linux x86-6
 
 La condivisione diretta trasmette solo il video. Le voci restano nella chiamata. Alcune reti possono impedire il collegamento diretto.
 
+## Salvare le voci dopo una battuta
+
+1. A ogni ingresso chiedi il consenso a tutti e premi **Ho il consenso di tutti · Attiva** nel Party. Coro tiene in RAM fino a un minuto delle voci che ascolti. Per includere la tua voce inviata, scegliere un’altra cartella o abilitare la scorciatoia, apri **Opzioni** prima della conferma.
+2. Quando è successo qualcosa che vuoi tenere, premi **15 s**, **30 s** o **60 s**. Coro salva subito le voci precedenti al clic in un WAV in **Musica/Coro** o nella cartella scelta. Se hai confermato da meno tempo, otterrai solo l’audio già disponibile.
+3. Puoi salvare altri momenti con un clic o, se abilitata, con la scorciatoia **Ctrl + Maiusc + F10** su Windows e Linux o **⌘ + Maiusc + F10** su Mac. Il salvataggio rapido è impostato su 30 secondi. Premi **•••** per cambiare durata o ritrovare il file.
+
+Il gioco e le dirette restano esclusi. **Ferma e svuota** cancella l’audio in memoria. Se esci o cambiano i partecipanti, Coro svuota la memoria e richiede una nuova conferma. I WAV già salvati restano sul computer.
+
 ## Verificare e installare il download
 
 Chiudi Coro. Prima di aprire il file, scarica `SHA256SUMS.txt` dalla [stessa versione](https://github.com/lorebotta/coro-updates/releases) del pacchetto. Nella cartella dei download esegui il comando per il tuo sistema.
